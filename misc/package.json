@@ -49,13 +49,13 @@
     "recharts": "^2.15.1",
     "tailwind-merge": "^3.0.1",
     "tailwindcss-animate": "^1.0.7",
-    "zod": "^4.6.6"
+    "zod": "^4.6.7"
   },
   "engines": {
     "node": ">=20"
   },
   "overrides": {
-    "minimatch": "^10.2.1",
+    "minimatch": "^11.0.1",
     "@tootallnate/once": "^3.0.1",
     "uuid": "^14.0.0",
     "@grpc/grpc-js": "1.14.5",
@@ -64,6 +64,7 @@
     "protobufjs": "^7.6.5",
     "qs": "^6.17.1",
     "@opentelemetry/core": "^2.10.0",
+    "@opentelemetry/instrumentation-http": "^0.222.0",
     "@opentelemetry/propagator-jaeger": "^2.10.0",
     "@opentelemetry/instrumentation-pg": "^0.73.0",
     "@opentelemetry/instrumentation-cassandra-driver": "^0.66.0",
@@ -75,7 +76,10 @@
     "@opentelemetry/instrumentation-tedious": "^0.40.0",
     "@opentelemetry/sdk-node": "^0.218.0",
     "@opentelemetry/exporter-prometheus": "^0.218.0",
-    "handlebars": "^4.7.10"
+    "handlebars": "^4.7.10",
+    "@genkit-ai/core": {
+      "zod": "^4.6.7"
+    }
   },
   "devDependencies": {
     "@types/node": "^20",
